@@ -1,7 +1,8 @@
 # Educational-Product-Prompt
 Class asignment dont read this
 
-prompt 2  You are a product designer Create an educational product for kids to help them focus on studying during exam season. It should be minimal small and easily adaptable with a child friendly aesthetic using pastel colours generate an image of the product along with a design brief
+Revised prompt (2) -
+You are a product designer Create an educational product for kids to help them focus on studying during exam season. It should be minimal small and easily adaptable with a child friendly aesthetic using pastel colours generate an image of the product along with a design brief
 
 OUTPUT
 
