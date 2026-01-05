@@ -1,141 +1,125 @@
 # Educational-Product-Prompt
 Class asignment dont read this
 
-PROMPT ONE- Create an educational product for children to help them focus on studying during exams
-      
-        
-        
-   OUTPUT-
-        Here’s a **well-thought, exam-focused educational product concept** designed specifically for children (ages ~8–14), combining psychology, design, and usability—something you’d likely appreciate given your product/design background.
+prompt 2  You are a product designer Create an educational product for kids to help them focus on studying during exam season. It should be minimal small and easily adaptable with a child friendly aesthetic using pastel colours generate an image of the product along with a design brief
+
+OUTPUT
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d0c31704-2d94-46e9-910f-7d208569782a" />
+
+ Additional prompt - add the design breif
+
+ OUTPUT-
+ ### **Design Brief – Focus Orbit**
 
 ---
 
-## Product Name
+#### **Project Title**
 
-**Focus Orbit**
-
-**Tagline:** *Study. One loop at a time.*
+**Focus Orbit** – A minimal focus tool for children during exam season
 
 ---
 
-## What It Is
+#### **Objective**
 
-**Focus Orbit** is a **physical + visual focus tool** that helps children structure short, effective study sessions during exams using **timed cycles, tactile interaction, and visual rewards**—without screens or distractions.
-
-Think of it as a **child-friendly Pomodoro**, designed for anxious, restless, or easily distracted learners.
+To design a **small, non-digital educational product** that helps children improve focus, reduce anxiety, and build consistent study habits during exam periods through structured time, visual cues, and positive reinforcement.
 
 ---
 
-## Core Problem It Solves
+#### **Target Users**
 
-Children struggle during exams because of:
+* Children aged **8–14 years**
+* Students preparing for school exams
+* Particularly helpful for children who experience:
 
-* Short attention spans
-* Anxiety and overwhelm
-* Difficulty starting tasks
-* Overstimulation from screens
+  * Short attention spans
+  * Exam-related stress
+  * Difficulty starting or sustaining study sessions
 
-Focus Orbit reduces **cognitive load** by breaking studying into **clear, manageable loops**.
-
----
-
-## The Product (Physical)
-
-### 1. The Focus Dial (Main Object)
-
-A **circular rotating desk tool** divided into segments.
-
-* Each segment = **10 minutes of focused study**
-* A soft mechanical click when rotated (satisfying, grounding)
-* Visual countdown (orbiting dot or slider moves as time passes)
-
-No alarms. No noise. Just *visible time passing*.
+Secondary users: Parents and educators who support structured studying at home.
 
 ---
 
-### 2. Orbit Cards (Study Prompts)
+#### **Problem Statement**
 
-Small, color-coded cards inserted into the dial.
-
-Examples:
-
-* 📘 *Read & underline*
-* ✏️ *Solve 5 problems*
-* 🧠 *Revise yesterday’s notes*
-* 📝 *Explain out loud*
-
-This removes the “what do I do now?” paralysis.
+During exam season, children often feel overwhelmed by large volumes of study material and lack the ability to self-regulate focus. Digital tools add distractions, while traditional timers feel rigid or stressful. There is a need for a **gentle, engaging, and screen-free solution** that makes studying feel approachable rather than intimidating.
 
 ---
 
-### 3. Break Tokens (Micro-Rewards)
+#### **Design Solution**
 
-After completing one full orbit:
-
-* Child earns a **break token**
-* Tokens unlock:
-
-  * Stretch break
-  * Doodle break
-  * Snack break
-  * 5 minutes of free play
-
-This uses **positive reinforcement**, not pressure.
+**Focus Orbit** is a compact, tabletop focus system that breaks studying into **10-minute loops** using a rotating dial, task prompt cards, and reward tokens. The product transforms studying into a calm, repeatable routine while encouraging autonomy and motivation.
 
 ---
 
-## How a Study Session Works
+#### **Key Features**
 
-1. Child inserts 3–4 Orbit Cards
-2. Rotates the dial → starts one 10-min loop
-3. Focuses on *only that task*
-4. Completes the loop → earns a token
-5. Short break
-6. Repeat
+* **Rotating Focus Dial**
 
-✔ Clear start
-✔ Clear end
-✔ No overwhelm
+  * Visually represents 10-minute focus intervals
+  * Smooth, tactile rotation with no sound alarms
+  * Encourages time awareness without pressure
 
----
+* **Orbit Cards**
 
-## Design Language (Child-Friendly but Not Toyish)
+  * Simple task prompts (e.g., *Read & underline*, *Solve 5 problems*)
+  * Reduces decision fatigue
+  * Allows flexible adaptation across subjects
 
-* Soft matte plastic
-* Rounded forms (non-intimidating)
-* Calm colors (sage, blue, muted yellow)
-* Space metaphor: *orbits, loops, missions*
+* **Break Tokens**
 
-This makes studying feel like **progress**, not punishment.
+  * Earned after completing a focus loop
+  * Encourage short, healthy breaks
+  * Reinforce positive study behavior
 
----
+* **Compact & Modular Form**
 
-## Why It Works (Psychology-Backed)
-
-* **Chunking** reduces anxiety
-* **Tactile interaction** improves focus
-* **Visible time** feels shorter than abstract time
-* **Choice + autonomy** increases motivation
-* **No screens** = no dopamine hijack
+  * Desk-friendly footprint
+  * Easy to carry and store
+  * Adaptable for different study lengths
 
 ---
 
-## Optional Add-Ons
+#### **Visual & Aesthetic Language**
 
-* Parent guide for exam weeks
-* Subject-specific Orbit Cards
-* Anxiety-calming breathing card
-* Classroom version for group study
+* **Color Palette:** Soft pastels (sage green, muted yellow, powder blue)
+* **Material:** Matte plastic for a warm, non-toy-like feel
+* **Form Language:** Rounded edges and circular geometry to evoke calm and continuity
+* **Theme:** Subtle space-inspired elements (orbits, stars) symbolizing progress and flow
+
+The design avoids overstimulation while remaining friendly and engaging.
 
 ---
 
-## One-Line Pitch
+#### **User Experience Goals**
 
-*A simple physical system that turns exam studying into calm, achievable focus loops for children.*
+* Reduce exam-related anxiety
+* Improve focus through manageable time blocks
+* Encourage independent study habits
+* Create a sense of achievement without pressure
+* Provide structure without strict enforcement
 
-If you want, I can:
+---
 
-* Turn this into a **product design report**
-* Create **branding + visual identity**
-* Adapt it for **children with ADHD**
-* Make it **India-specific (exam culture focused)**
+#### **Design Values**
+
+* Minimal
+* Child-friendly but not childish
+* Screen-free
+* Calm and reassuring
+* Intuitive and inclusive
+
+---
+
+#### **Outcome**
+
+Focus Orbit redefines exam-time studying as a **calm, achievable, and rewarding experience**, helping children stay focused one loop at a time while building confidence and consistency in their learning process.
+
+---
+
+If you want, I can also:
+
+* Convert this into a **college submission–ready brief**
+* Add **manufacturing & material justification**
+* Write a **user journey or storyboard**
+* Adapt it for **children with ADHD or neurodivergent needs**
